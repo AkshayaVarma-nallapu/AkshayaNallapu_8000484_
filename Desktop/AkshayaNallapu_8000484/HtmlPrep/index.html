@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>this is saves as index</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        /* Navigation */
+
+        nav {
+
+            background-color: #333;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        nav a {
+
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+
+            color: yellow;
+        }
+
+        /* Welcome Banner */
+
+        #welcomeBanner {
+
+            background-color: blue;
+            color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        .highlight {
+
+            background-color: yellow;
+            color: black;
+            font-weight: bold;
+            padding: 5px;
+        }
+
+        /* Gallery */
+
+        table {
+
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        td {
+
+            text-align: center;
+            padding: 10px;
+        }
+
+        .eventImage {
+
+            width: 220px;
+            height: 150px;
+            border: 3px solid black;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        /* Form */
+
+        form {
+
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        input,
+        select,
+        textarea {
+
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 15px;
+        }
+
+        button {
+
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+
+            background-color: darkgreen;
+        }
+
+        /* Video */
+
+        video {
+
+            border: 3px solid black;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        footer {
+
+            text-align: center;
+            margin-top: 40px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#events">Events</a>
+
+        <a href="#contact">Contact</a>
+
+        <a href="help.html" target="_blank">Help</a>
+
+    </nav>
+
+    <!-- Main -->
+
+    <main>
+
+        <!-- Welcome Section -->
+
+        <section id="home">
+
+            <div id="welcomeBanner">
+
+                <h1>
+                    Welcome
+                </h1>
+
+                <p class="highlight">
+                    Join the events happening in your community!
+                </p>
+
+                <p>
+
+                    <span style="color:red; font-weight:bold;">
+
+                        Special Offer:
+                        Free registration for 10 member(first 10)
+
+                    </span>
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Events Section -->
+
+        <section id="events">
+
+            <h2 class="highlight">
+                Community Event Gallery
+            </h2>
+
+            <table border="1">
+
+                <tr>
+
+                    <td>
+
+                        <img src="https://wallpapercave.com/wp/wp4035975.jpg"
+                             alt="Music Event"
+                             title="Music Festival"
+                             class="eventImage"
+                             ondblclick="enlargeImage(this)">
+
+                        <p>Music Festival</p>
+
+                    </td>
+
+                    <td>
+
+                        <img src="https://alpishofood.com/wp-content/uploads/2024/11/image-3-1024x585.jpeg"
+                             alt="Food Event"
+                             title="Food Carnival"
+                             class="eventImage"
+                             ondblclick="enlargeImage(this)">
+
+                        <p>Food Carnival</p>
+
+                    </td>
+
+                    <td>
+
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.klfuftUppThQb5hKw2CV-QHaFj?pid=Api&P=0&h=180"
+                             alt="Art Event"
+                             title="Art Exhibition"
+                             class="eventImage"
+                             ondblclick="enlargeImage(this)">
+
+                        <p>Art Exhibition</p>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>
+
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.baEj-7_ZfOV6aSqsiFvuqwHaE8?pid=Api&P=0&h=180"
+                             alt="Dance Event"
+                             title="Dance Show"
+                             class="eventImage"
+                             ondblclick="enlargeImage(this)">
+
+                        <p>Dance Program</p>
+
+                    </td>
+
+                    <td>
+
+                        <img src="https://www.ptvenglishmediumprimary.com/wp-content/uploads/2022/12/Annual-Sports-Meet-1.jpeg"
+                             alt="Sports Event"
+                             title="Sports Meet"
+                             class="eventImage"
+                             ondblclick="enlargeImage(this)">
+
+                        <p>Sports Meet</p>
+
+                    </td>
+
+                    <td>
+
+                        <img src="https://picsum.photos/220/150?6"
+                             alt="Book Fair"
+                             title="Book Fair"
+                             class="eventImage"
+                             ondblclick="enlargeImage(this)">
+
+                        <p>Book Fair</p>
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- Registration Section -->
+
+        <section id="contact">
+
+            <h2 class="highlight">
+                Event Registration Form
+            </h2>
+
+            <form onsubmit="showOutput(); return false;">
+
+                <label>Name:</label>
+
+                <input type="text"
+                       id="name"
+                       placeholder="Enter your name"
+                       required
+                       autofocus>
+
+                <label>Email:</label>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label>Phone Number:</label>
+
+                <input type="text"
+                       id="phone"
+                       placeholder="Enter 10 digit number"
+                       onblur="validatePhone()"
+                       required>
+
+                <label>Select Date:</label>
+
+                <input type="date" required>
+
+                <label>Select Event:</label>
+
+                <select id="eventType"
+                        onchange="showFee(); savePreference()"
+                        required>
+
+                    <option value="">
+                        Select Event
+                    </option>
+
+                    <option value="Music">
+                        Music Event
+                    </option>
+
+                    <option value="Sports">
+                        Sports Event
+                    </option>
+
+                    <option value="Food">
+                        Food Festival
+                    </option>
+
+                </select>
+
+                <p id="feeDisplay"></p>
+
+                <label>Feedback Message:</label>
+
+                <textarea id="feedback"
+                          placeholder="Enter your feedback"
+                          onkeyup="countCharacters()"></textarea>
+
+                <p>
+                    Characters:
+                    <span id="charCount">0</span>
+                </p>
+
+                <button type="submit"
+                        onclick="showConfirmation()">
+
+                    Register
+
+                </button>
+
+                <button type="button"
+                        onclick="clearPreferences()">
+
+                    Clear Preferences
+
+                </button>
+
+                <br><br>
+
+                <output id="outputMessage"></output>
+
+            </form>
+
+        </section>
+
+        <!-- Video Section -->
+
+        <section>
+
+            <h2 class="highlight">
+                Event Promo Video
+            </h2>
+
+            <video width="500"
+                   controls
+                   oncanplay="videoReady()">
+
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+                        type="video/mp4">
+
+            </video>
+
+            <p id="videoMessage"></p>
+
+        </section>
+
+        <!-- Geolocation Section -->
+
+        <section>
+
+            <h2 class="highlight">
+                Find Nearby Events
+            </h2>
+
+            <button onclick="findLocation()">
+
+                Find Nearby Events
+
+            </button>
+
+            <p id="locationResult"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <hr>
+
+        <p>
+            © 2026 Local Community Event Portal
+        </p>
+
+    </footer>
+
+    <script>
+
+        console.log("Portal Loaded Successfully");
+
+        // Phone Validation
+
+        function validatePhone() {
+
+            let phone =
+            document.getElementById("phone").value;
+
+            if(phone.length != 10 || isNaN(phone)) {
+
+                alert("Enter valid 10 digit phone number");
+            }
+        }
+
+        // Event Fee
+
+        function showFee() {
+
+            let event =
+            document.getElementById("eventType").value;
+
+            let fee = "";
+
+            if(event == "Music") {
+
+                fee = "Event Fee: ₹100";
+            }
+
+            else if(event == "Sports") {
+
+                fee = "Event Fee: ₹200";
+            }
+
+            else if(event == "Food") {
+
+                fee = "Event Fee: ₹150";
+            }
+
+            document.getElementById("feeDisplay").innerHTML =
+            fee;
+        }
+
+        // Confirmation
+
+        function showConfirmation() {
+
+            alert("Registration Submitted Successfully!");
+        }
+
+        // Output Message
+
+        function showOutput() {
+
+            document.getElementById("outputMessage").innerHTML =
+
+            "Thank you for registering!";
+        }
+
+        // Enlarge Image
+
+        function enlargeImage(img) {
+
+            img.style.width = "320px";
+            img.style.height = "220px";
+        }
+
+        // Character Count
+
+        function countCharacters() {
+
+            let text =
+            document.getElementById("feedback").value;
+
+            document.getElementById("charCount").innerHTML =
+            text.length;
+        }
+
+        // Video Ready
+
+        function videoReady() {
+
+            document.getElementById("videoMessage").innerHTML =
+
+            "Video ready to play";
+        }
+
+        // Warning Before Exit
+
+        window.onbeforeunload = function() {
+
+            return "Your form is not submitted!";
+        }
+
+        // Save Preference
+
+        function savePreference() {
+
+            let selectedEvent =
+            document.getElementById("eventType").value;
+
+            localStorage.setItem(
+                "preferredEvent",
+                selectedEvent
+            );
+
+            sessionStorage.setItem(
+                "sessionEvent",
+                selectedEvent
+            );
+        }
+
+        // Load Preference
+
+        window.onload = function() {
+
+            let savedEvent =
+            localStorage.getItem("preferredEvent");
+
+            if(savedEvent) {
+
+                document.getElementById("eventType").value =
+                savedEvent;
+
+                showFee();
+            }
+        }
+
+        // Clear Storage
+
+        function clearPreferences() {
+
+            localStorage.clear();
+
+            sessionStorage.clear();
+
+            alert("Preferences Cleared");
+        }
+
+        // Geolocation
+
+        function findLocation() {
+
+            if(navigator.geolocation) {
+
+                navigator.geolocation.getCurrentPosition(
+
+                    showPosition,
+                    showError,
+
+                    {
+                        enableHighAccuracy: true,
+                        timeout: 5000
+                    }
+                );
+            }
+
+            else {
+
+                alert("Geolocation not supported");
+            }
+        }
+
+        function showPosition(position) {
+
+            document.getElementById("locationResult").innerHTML =
+
+            "Latitude: " + position.coords.latitude +
+
+            "<br>Longitude: " + position.coords.longitude;
+        }
+
+        function showError(error) {
+
+            switch(error.code) {
+
+                case error.PERMISSION_DENIED:
+
+                    alert("Permission Denied");
+                    break;
+
+                case error.TIMEOUT:
+
+                    alert("Location Request Timed Out");
+                    break;
+
+                case error.POSITION_UNAVAILABLE:
+
+                    alert("Location Information Unavailable");
+                    break;
+
+                default:
+
+                    alert("Unknown Error");
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>
